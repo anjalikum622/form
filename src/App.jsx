@@ -92,7 +92,7 @@ function App() {
 
         
         <div>
-          <label>
+          <label>+
             <input
               type="checkbox"
               {...register("ischeck", { required: "You must accept terms" })}
